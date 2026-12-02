@@ -70,6 +70,11 @@ Jangan tunggu sampai laptop mati total kalau kamu ketemu salah satu kondisi beri
 
 Charger yang rusak atau dayanya kurang bisa bikin laptop mati pas dicas atau nggak dapet suplai yang stabil. Kalau emang perlu ganti, cocokin tiga hal ini sama label di charger aslinya: **voltase (V)**, **arus (A) atau daya (W)**, dan **ukuran serta jenis konektornya**. Jangan pakai adaptor dengan daya lebih kecil dari aslinya.
 
+<figure class="tip-figure tip-figure--ilus">
+<img src="/img/tips/ilustrasi-label-charger-laptop.webp" alt="Contoh label charger laptop dengan penunjuk bagian voltase, arus atau daya, dan ukuran konektor" width="1440" height="1720" loading="lazy" decoding="async">
+<figcaption>Ilustrasi Plandemic Space: bagian yang dicocokkan di label charger. Angkanya cuma contoh, cek label di charger asli laptopmu.</figcaption>
+</figure>
+
 Sebagai perbandingan, ada toko charger laptop di Shopee kayak [Casan Laptopku](https://s.shopee.co.id/7Kx8yfHuU7) dan [Pusat Charger Laptop](https://s.shopee.co.id/30o9oiuPir). Kami belum nyoba produknya, jadi cek dulu ulasannya dan pastiin spesifikasinya cocok. Kalau ragu, bawa laptop dan charger lamanya buat dicek dulu, soalnya kadang penyebabnya bukan di charger.
 
 Kalau laptop kamu juga kerasa panas, baca juga [kenapa laptop cepat panas dan kapan itu wajar](/tips/kenapa-laptop-cepat-panas).

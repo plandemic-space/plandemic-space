@@ -39,6 +39,11 @@ Di printer inkjet, tinta yang lama didiemin bisa **kering di sekitar nozzle** (l
 | Printer sibuk lama sebelum nyetak | Siklus pembersihan otomatis lagi jalan |
 | Muncul pesan error atau lampu berkedip terus | Perlu dicek sesuai pesan spesifik di printernya |
 
+<figure class="tip-figure tip-figure--ilus">
+<img src="/img/tips/ilustrasi-pola-tes-nozzle-printer.webp" alt="Perbandingan pola tes nozzle printer: garis utuh pada kondisi normal dan garis putus pada nozzle yang tersumbat" width="1440" height="1160" loading="lazy" decoding="async">
+<figcaption>Ilustrasi Plandemic Space: contoh pola tes nozzle. Bentuk polanya beda di tiap merek dan tipe printer.</figcaption>
+</figure>
+
 Kenali lebih lanjut ciri-cirinya di [hasil print bergaris atau buram: penyebab dan cara mengeceknya](/tips/print-bergaris-atau-buram).
 
 ## Contoh Gambaran Kasus

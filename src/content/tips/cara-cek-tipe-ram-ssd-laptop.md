@@ -27,6 +27,11 @@ Ada tiga bentuk SSD yang beredar:
 - **M.2 SATA** — kartu kecil memanjang, kecepatannya masih setara SATA biasa
 - **M.2 NVMe** — bentuk fisiknya mirip M.2 SATA, tapi lewat jalur PCIe sehingga jauh lebih cepat
 
+<figure class="tip-figure tip-figure--ilus">
+<img src="/img/tips/ilustrasi-bentuk-ssd-laptop.webp" alt="Perbandingan tiga bentuk SSD laptop: 2,5 inci SATA, M.2 SATA dengan dua takik, dan M.2 NVMe dengan satu takik" width="1440" height="1400" loading="lazy" decoding="async">
+<figcaption>Ilustrasi Plandemic Space: perbedaan bentuk tiga jenis SSD laptop. Jumlah takik di konektor M.2 jadi petunjuk awal, tapi tetap cocokkan dengan spesifikasi slot laptopmu.</figcaption>
+</figure>
+
 Bagian paling sering bikin salah beli: M.2 SATA dan M.2 NVMe bentuknya nyaris identik, tapi slot motherboard belum tentu support dua-duanya. Bentuk notch (potongan pin) di konektornya bisa jadi petunjuk awal, tapi **nggak cukup buat mastiin apakah SSD itu SATA atau NVMe** — notch yang cocok secara fisik nggak otomatis berarti slotnya bakal ngebaca atau jalan optimal; sebagian motherboard cuma nyediain jalur PCIe terbatas (misalnya cuma PCIe x2) buat slot M.2-nya, jadi SSD NVMe secepat apapun tetap ke-bottleneck. Cara paling pasti: cek buku manual servis resmi laptopnya (cari "service manual [nomor model laptop]"), karena ini nggak kebaca lewat software apapun.
 
 Buat lihat interface yang **udah terpasang sekarang**, buka [CrystalDiskInfo](https://crystalmark.info/en/software/crystaldiskinfo/) — langsung kelihatan SATA atau NVMe (PCIe).

@@ -283,6 +283,12 @@ Terpasang: kenapa-laptop-cepat-panas (2 foto kipas/heatsink berdebu), laptop-ser
 tanda-laptop-butuh-servis (baterai melelehkan casing), print-bergaris-atau-buram (kuras tinta, kiri sebelum/kanan sesudah,
 penyebab tinta aspal = kemasan tulisan ori, isi palsu), ssd-atau-hdd-laptop-lama (HDD + SSD terpasang bareng; foto paling buram, boleh dibuang).
 
+**ILUSTRASI DI ARTIKEL (21 Nov 2026):** karena owner tidak punya foto asli untuk beberapa topik, dibuat 4 ilustrasi vektor
+(diekspor ke WebP di `public/img/tips/ilustrasi-*.webp`): bentuk SSD (cara-cek-tipe-ram-ssd-laptop), baterai HP normal vs menggembung
+(hp-cepat-panas), pola tes nozzle (printer-jarang-dipakai-bermasalah), label charger (laptop-sering-mati-sendiri). Aturan: keterangan
+SELALU diawali "Ilustrasi Plandemic Space" (jangan "Dokumentasi", itu khusus foto asli); kanvas 720 px dengan teks besar supaya terbaca di
+HP; hanya untuk hal yang bisa digambar akurat; tampil dengan kelas `tip-figure--ilus` (lebar maks 520 px di desktop).
+
 **PENDING / perlu keputusan owner:**
 - [ ] `aggregateRating` (4.9 / 32 ulasan) di schema LocalBusiness adalah ulasan yang dikelola sendiri —
       Google tidak menampilkan bintang untuk jenis ini dan bisa dianggap self-serving. Dibiarkan seperti semula;

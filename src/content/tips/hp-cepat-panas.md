@@ -56,6 +56,11 @@ Segera periksakan HP-nya kalau:
 - Baterai tiba-tiba boros atau turun drastis dibanding biasanya.
 - HP pernah kena air atau jatuh, terus abis itu jadi gampang panas. Panas abis kebentur atau kena air bisa jadi tanda ada komponen bermasalah, jadi [jangan disepelekan](/tips/hp-mati-total-kena-air-jatuh).
 
+<figure class="tip-figure tip-figure--ilus">
+<img src="/img/tips/ilustrasi-baterai-hp-normal-menggembung.webp" alt="Gambar potongan samping HP: baterai normal yang rata dan baterai menggembung yang mengangkat casing belakang" width="1440" height="1380" loading="lazy" decoding="async">
+<figcaption>Ilustrasi Plandemic Space: potongan samping HP dengan baterai normal (kiri) dan baterai menggembung (kanan). Bukan skala sebenarnya.</figcaption>
+</figure>
+
 Ganti baterai, cek konektor charging, dan periksa komponen lain sebaiknya diserahkan ke teknisi. HP-nya rapat dan padat, salah bongkar malah bisa nambah masalah.
 
 **HP kamu masih panas berlebihan padahal udah dicoba langkah-langkah di atas?** [Konsultasikan ke Plandemic Space via WhatsApp](https://wa.me/6282241439784?text=Halo%2C%20HP%20saya%20cepat%20panas%2C%20mau%20konsultasi), sebutin merek HP-nya serta kapan biasanya panasnya muncul.
